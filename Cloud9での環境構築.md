@@ -1,7 +1,7 @@
 ## インストール
 ```
 docker-compose up -d
-sudo yum install postgresql-devel
+sudo yum install -y postgresql-devel
 bundle install
 bundle exec rails db:create
 bundle exec rails db:migrate
